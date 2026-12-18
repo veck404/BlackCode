@@ -17,7 +17,7 @@ An interactive learning platform that helps developers master Data Structures & 
 
 ---
 
-## 🧱 Tech Stack
+## Tech Stack
 
 | Layer      | Details                                   |
 | ---------- | ----------------------------------------- |
