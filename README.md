@@ -112,7 +112,7 @@ The production build ships to [Vercel](https://vercel.com/) via the `vercel.app`
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository.
 2. Create a feature branch (`git checkout -b feature/awesome-idea`).
@@ -124,7 +124,7 @@ Please keep PRs focused and include tests or manual verification steps where rel
 
 ---
 
-## 📬 Contact
+## Contact
 
 - **Creator:** Victor Umaru ([@vector404](https://vector404.vercel.app))
 - **Email:** victor7ultimate@gmail.com
