@@ -102,7 +102,7 @@ Run `npm audit` or `npm audit fix` periodically to address dependency alerts.
 
 ---
 
-## 📦 Deployment
+## Deployment
 
 The production build ships to [Vercel](https://vercel.com/) via the `vercel.app` domain. Ensure the following for smooth deployments:
 
