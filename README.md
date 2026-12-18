@@ -89,7 +89,7 @@ npm run preview
 
 ---
 
-## 🧪 Quality Checks
+## Quality Checks
 
 | Script            | Purpose                             |
 | ----------------- | ----------------------------------- |
