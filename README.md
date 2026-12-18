@@ -29,7 +29,7 @@ An interactive learning platform that helps developers master Data Structures & 
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone & Install
 
@@ -70,7 +70,7 @@ npm run preview
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 .
